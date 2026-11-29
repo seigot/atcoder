@@ -37,7 +37,7 @@ Riffelsee san
 |  ABC489  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |
 |  ABC488  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |
 |  ABC487  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |
-|  ABC486  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |
+|  ABC486  |  -  |  -  |  Greedy  |  0/1 Knapsack DP  |  Edge-sorted DP with batched updates for equal weights.  |  -  |  -  |  -  |
 |  ABC485  |  -  |  -  |  DP  |  右の区切りを固定して、左の区切りが何通りあるかを数える  |  BFS / state management  |  -  |  -  |  -  |
 |  ABC484  |  -  |  -  |  Compare all candidates  |  O(n)  |  累積和/binary search  |  -  |  -  |  -  |
 |  ABC483  |  -  |  -  |  差分管理  |  累積和  |  -  |  -  |  -  |  -  |
