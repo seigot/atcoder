@@ -35,7 +35,7 @@ Riffelsee san
 |  ABC491  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |
 |  ABC490  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |
 |  ABC489  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |
-|  ABC488  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |
+|  ABC488  |  -  |  -  |  sliding window  |  Functional Graph/Doubling/N回移動  |  -  |  -  |  -  |  -  |
 |  ABC487  |  -  |  -  |  bfs  |  min,max,greedy  |  -  |  -  |  -  |  -  |
 |  ABC486  |  -  |  -  |  Greedy  |  0/1 Knapsack DP  |  Edge-sorted DP with batched updates for equal weights.  |  -  |  -  |  -  |
 |  ABC485  |  -  |  -  |  DP  |  右の区切りを固定して、左の区切りが何通りあるかを数える  |  BFS / state management  |  -  |  -  |  -  |
