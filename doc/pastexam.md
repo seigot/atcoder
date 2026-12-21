@@ -34,7 +34,7 @@ Riffelsee san
 |  ABC492  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |
 |  ABC491  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |
 |  ABC490  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |
-|  ABC489  |  -  |  -  |  binary search  |  topological sort  |  -  |  -  |  -  |  -  |
+|  ABC489  |  -  |  -  |  binary search  |  topological sort  |  Circular Array, Sorting, Fenwick Tree  |  -  |  -  |  -  |
 |  ABC488  |  -  |  -  |  sliding window  |  Functional Graph/Doubling/N回移動  |  -  |  -  |  -  |  -  |
 |  ABC487  |  -  |  -  |  bfs  |  min,max,greedy  |  -  |  -  |  -  |  -  |
 |  ABC486  |  -  |  -  |  Greedy  |  0/1 Knapsack DP  |  Edge-sorted DP with batched updates for equal weights.  |  -  |  -  |  -  |
