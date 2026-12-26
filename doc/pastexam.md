@@ -33,7 +33,7 @@ Riffelsee san
 |  ABC493  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |
 |  ABC492  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |
 |  ABC491  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |
-|  ABC490  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |
+|  ABC490  |  -  |  -  |  dp  |  bitmask/bfs  |  -  |  -  |  -  |  -  |
 |  ABC489  |  -  |  -  |  binary search  |  topological sort  |  Circular Array, Sorting, Fenwick Tree  |  -  |  -  |  -  |
 |  ABC488  |  -  |  -  |  sliding window  |  Functional Graph/Doubling/N回移動  |  -  |  -  |  -  |  -  |
 |  ABC487  |  -  |  -  |  bfs  |  min,max,greedy  |  -  |  -  |  -  |  -  |
