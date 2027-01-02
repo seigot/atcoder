@@ -25,6 +25,7 @@ Riffelsee san
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 |  xxx  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |  -  |
 |  AWC Beta 0235  |  -  |  -  |  greedy+sort  |  imos/accumulated sum, bisect-left  |  -  |  -  |
+|  AWC Beta 0234  |  -  |  -  |  brute force  |  brute force+queue  |  -  |  -  |
 |  AWC Beta 0233  |  -  |  -  |  sort,max  |  2-state DP  |  -  |  -  |
 
 
